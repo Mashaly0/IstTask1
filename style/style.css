@@ -1,0 +1,45 @@
+
+body{
+    font-family: Arial, sans-serif;
+    border:5px solid  saddlebrown;
+    background: rgb(233, 27, 27);
+    padding: 50px;
+}
+
+.firstNav{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+}
+button{
+    padding: 3px;
+    border: none;
+}
+
+   table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 14px;
+      text-align: center;
+    }
+
+    th, td {
+      border: 1px solid #999;
+      padding: 6px 8px;
+      vertical-align: middle;
+    }
+
+    th {
+      background-color: #f4f4f4;
+    }
+
+    th select, th input {
+      width: 90%;
+      font-size: 12px;
+      padding: 2px 4px;
+      margin-top: 4px;
+    }
+
+
+

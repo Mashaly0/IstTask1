@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="/style/style.css">
+  <link rel="stylesheet" href="/style/bootstrap.min.css">
+  <link rel="stylesheet" href="/fontawesome-free-7.0.0-web/css/all.min.css">
+  <link href="https://cdn.jsdelivr.net/npm/@n8n/chat/dist/style.css" rel="stylesheet" />
+  <script type="module">
+    import { createChat } from 'https://cdn.jsdelivr.net/npm/@n8n/chat/dist/chat.bundle.es.js';
+
+    createChat({
+      webhookUrl: 'https://mashaly0.app.n8n.cloud/webhook/43243b07-ea87-4ecb-b6d7-9410789d6db3/chat '
+    });
+  </script>
+  <title>TaskOne</title>
+</head>
+
+<body>
+  <div>
+
+    <!-- Header -->
+    <div class="p-2 m-l-5">
+      <h4>Containers Needs Transport</h4>
+    </div>
+    <!--End Header -->
+
+    <!-- Secotion two-->
+    <div>
+      <div class="firstNav">
+
+        <!--buttonS -->
+        <div class="buttons d-flex gap-3">
+          <button style=" color: white;background-color: rgba(53,116,174,255);"><i class="fa-solid fa-print"></i>Print
+          </button>
+          <button style="color: white;background-color: #3cab69;"><i class="fa-solid fa-filter"></i>Filter</button>
+          <button style="color: white;background-color: #f0af12;"><i class="fa-solid fa-print"></i>Add/Remove
+            Container</button>
+          <button style="color: white;background-color: #f96954;">Cancel Sorting</button>
+        </div>
+
+        <!-- Filters -->
+        <div class="d-flex  ">
+          <div class="d-flex flex-column align-items-start p-2 gap-2 ">
+            <label for="country">Group By</label>
+            <select id="country" name="country" style="width: 300px;">
+              <option value="eg">Port</option>
+              <option value="sa">السعودية</option>
+              <option value="us">أمريكا</option>
+            </select>
+            <button style="color: white;background-color: #3cab69;">Confirm</button>
+          </div>
+          <div class="d-flex flex-column align-items-start p-2 gap-2">
+            <label for="country">orderby</label>
+            <select id="country" name="country" style="width: 200px;">
+              <option value="eg">Port</option>
+              <option value="sa">السعودية</option>
+              <option value="us">أمريكا</option>
+            </select>
+            <button style="color: white;background-color: #3cab69;">Confirm</button>
+          </div>
+          <div class="d-flex flex-column align-items-start p-2 gap-2">
+            <br>
+            <select id="country" name="country" style="width: 100px;">
+              <option value="eg">description</option>
+              <option value="sa">السعودية</option>
+              <option value="us">أمريكا</option>
+            </select>
+          </div>
+
+        </div>
+      </div>
+    </div>
+
+
+
+    </head>
+
+    <body>
+      <div class="m-4">
+        <table>
+          <thead>
+            <tr>
+              <th>Port <br><select>
+                  <option>select</option>
+                </select></th>
+              <th>Operation Code <br><input type="text" placeholder="Search"></th>
+              <th>Reference Number</th>
+              <th>Customer <br><select>
+                  <option>select</option>
+                </select></th>
+              <th>Operation Date <br><input type="text" placeholder="mm/dd/yy"></th>
+              <th>Content Type <br><select>
+                  <option>select</option>
+                </select></th>
+              <th>Container Size / No</th>
+              <th>Container NO <br><input type="text" placeholder="Search"></th>
+              <th>Commodity Type <br><select>
+                  <option>select</option>
+                </select></th>
+              <th>Service Type <br><select>
+                  <option>select</option>
+                </select></th>
+              <th>Task <br><select>
+                  <option>select</option>
+                </select></th>
+              <th>Last Update</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>RIYADH DRY PORT</td>
+              <td>O25-DOM-IN-5292</td>
+              <td>0</td>
+              <td>ABDULLATIF JAMEL ELECTRONICS & AIR CONDITIONING CO. LTD / ZAHER</td>
+              <td>23/07/2025</td>
+              <td>Container</td>
+              <td>40FT DRY</td>
+              <td>TLLU6409114</td>
+              <td>GENERAL</td>
+              <td>تصدير</td>
+              <td>تصدير</td>
+              <td>تحديث</td>
+            </tr>
+            <tr>
+              <td>RIYADH DRY PORT</td>
+              <td>O25-DOM-IN-5291</td>
+              <td>0</td>
+              <td>MAERSK AS ESPLANADEN 50 DK1263 COPENHAGEN K</td>
+              <td>23/07/2025</td>
+              <td>Container</td>
+              <td>40FT DRY</td>
+              <td>MRKU6195599</td>
+              <td>GENERAL</td>
+              <td>تصدير</td>
+              <td>تصدير</td>
+              <td>تحديث</td>
+            </tr>
+            <tr>
+              <td>RIYADH DRY PORT</td>
+              <td>O25-DOM-IN-5290</td>
+              <td>0</td>
+              <td>MAERSK A/S ESPLANADEN 50 DK1263 COPENHAGEN K</td>
+              <td>23/07/2025</td>
+              <td>Container</td>
+              <td>40FT DRY</td>
+              <td>MRKU4847240</td>
+              <td>GENERAL</td>
+              <td>تصدير</td>
+              <td>تصدير</td>
+              <td>تحديث</td>
+            </tr>
+            <tr>
+              <td>KING ABDUL AZIZ PORT, DAMMAM</td>
+              <td>O25-DOM-IN-5289</td>
+              <td>0</td>
+              <td>MATN AL-SAFINA LOGISTICS SERVICES EST</td>
+              <td>23/07/2025</td>
+              <td>Container</td>
+              <td>40FT DRY</td>
+              <td>CAIU7895743</td>
+              <td>GENERAL</td>
+              <td>تصدير</td>
+              <td>تصدير</td>
+              <td>تحديث</td>
+            </tr>
+            <tr>
+              <td>KING ABDUL AZIZ PORT, DAMMAM</td>
+              <td>O25-DOM-IN-5289</td>
+              <td>0</td>
+              <td>MATN AL-SAFINA LOGISTICS SERVICES EST</td>
+              <td>23/07/2025</td>
+              <td>Container</td>
+              <td>40FT DRY</td>
+              <td>RFCU5131734</td>
+              <td>GENERAL</td>
+              <td>تصدير</td>
+              <td>تصدير</td>
+              <td>تحديث</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+  </div>
+</body>
+
+<br>
+<input>
+<search>ahmed</search>
+
+</html>
